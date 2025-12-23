@@ -1,0 +1,42 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 20px;
+    background-color: rgba(138, 182, 249, 0.781);
+}
+.form-container {
+  background-color: white;
+  padding: 30px;
+  max-width: 400px;
+  margin:  80px auto;
+  border-radius: 7px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px ;
+  cursor: pointer;
+}
+.error {
+  color: red;
+  font-size: 13px;
+  display: block; /* Yeh line add karo */
+  margin-bottom: 8px;
+}
+
+
+#successMessage {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
+}
